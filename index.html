@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>Pastry Recipes</title>
+  <!-- fonts and icon -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+  <div class="container">
+    <!-- navbar  -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <i class="fas fa-cake-candles"></i> 
+          <span>Pastry Recipes</span>
+        </div>
+        <ul class="nav-links">
+          <li><a class="nav-item active" data-page="home">Home</a></li>
+          <li><a class="nav-item" data-page="recipes">Recipes</a></li>
+          <li><a class="nav-item" data-page="categories">Categories</a></li>
+          <li><a class="nav-item" data-page="about">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- home page  -->
+    <section id="home" class="page active-page">
+      <div class="hero">
+        <div class="hero-content">
+          <h1>Sweet Treats &<br><span>Pastries</span> to Bake</h1>
+          <p>Find the best recipes for cakes, cookies, pies and more. Easy to follow, hard to resist.</p>
+          <div class="search-box">
+            <input type="text" placeholder="Search recipes... e.g. 'Chocolate Chip Cookies'">
+            <button><i class="fas fa-search"></i> Search</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title" style="font-size: 2.2rem; font-weight: 600; margin: 2.5rem 0 1.8rem; display: flex; align-items: center; gap: 12px;">
+        <i class="fas fa-star"></i>
+        <h2>Today's Featured Pastries</h2>
+      </div>
+
+      <div class="recipe-grid">
+        <!-- card 1 - Classic Chocolate Chip Cookies -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-cookie-bite"></i></div>
+          <div class="card-content">
+            <h3>Chocolate Chip Cookies</h3>
+            <p class="description">Crispy edges, chewy centers, loaded with chocolate chunks.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0 (312)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 30 min</span><span><i class="fas fa-signal"></i> Easy</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <!-- card 2 - New York Cheesecake -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-cheese"></i></div>
+          <div class="card-content">
+            <h3>New York Cheesecake</h3>
+            <p class="description">Creamy, dense, with a buttery graham cracker crust.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span><span class="rating-number">4.8 (204)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 1.5 hr</span><span><i class="fas fa-chart-line"></i> Medium</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <!-- card 3 - Classic Apple Pie -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-apple-alt"></i></div>
+          <div class="card-content">
+            <h3>Apple Pie</h3>
+            <p class="description">Flaky crust, cinnamon-spiced apples, best served warm.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0 (178)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 1 hr 15 min</span><span><i class="fas fa-signal"></i> Medium</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <!-- card 4 - Fudgy Brownies -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-square"></i></div>
+          <div class="card-content">
+            <h3>Fudgy Brownies</h3>
+            <p class="description">Ultra-rich, dense, with a crackly top and gooey center.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span><span class="rating-number">4.9 (256)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 40 min</span><span><i class="fas fa-signal"></i> Easy</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <!-- card 5 - French Macarons -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-circle"></i></div>
+          <div class="card-content">
+            <h3>French Macarons</h3>
+            <p class="description">Delicate almond meringue cookies with buttercream filling.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span><span class="rating-number">4.2 (98)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 2 hr</span><span><i class="fas fa-chart-line"></i> Hard</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <!-- card 6 - Tiramisu -->
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-mug-hot"></i></div>
+          <div class="card-content">
+            <h3>Tiramisu</h3>
+            <p class="description">Coffee-soaked ladyfingers, mascarpone cream, cocoa dusting.</p>
+            <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0 (145)</span></div>
+            <div class="meta-info"><span><i class="far fa-clock"></i> 45 min</span><span><i class="fas fa-signal"></i> Medium</span></div>
+            <a class="recipe-btn view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <!-- explore more -->
+      <div style="text-align: center; margin: 1.5rem 0 2.5rem;">
+         <span id="exploreMoreLink" style="background: #f0e3da; padding: 0.6rem 2rem; border-radius: 40px; color: #864f32; font-weight: 500; cursor: pointer;">
+         <i class="fas fa-list-ul" style="margin-right: 10px;"></i>Explore more: Cupcakes · Puff Pastry · Pies </span>
+      </div>
+    </section>
+
+    <!-- recipes page -->
+    <section id="recipes" class="page">
+      <div class="page-title">
+        <i class="fas fa-book-open"></i>
+        <h2>All Pastry Recipes</h2>
+      </div>
+      <div class="recipe-grid">
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-cookie-bite"></i></div>
+          <div class="card-content"><h3>Chocolate Chip Cookies</h3><p class="description">Classic crispy-chewy cookies.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 30 min</span><span><i class="fas fa-signal"></i> Easy</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-cheese"></i></div>
+          <div class="card-content"><h3>New York Cheesecake</h3><p class="description">Rich & creamy.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span><span class="rating-number">4.8</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 1.5 hr</span><span><i class="fas fa-chart-line"></i> Medium</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-apple-alt"></i></div>
+          <div class="card-content"><h3>Apple Pie</h3><p class="description">Classic cinnamon apple.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 1h15</span><span><i class="fas fa-signal"></i> Medium</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-square"></i></div>
+          <div class="card-content"><h3>Fudgy Brownies</h3><p class="description">Ultra chocolatey.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span><span class="rating-number">4.9</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 40 min</span><span><i class="fas fa-signal"></i> Easy</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-circle"></i></div>
+          <div class="card-content"><h3>French Macarons</h3><p class="description">Delicate & fancy.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span><span class="rating-number">4.2</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 2 hr</span><span><i class="fas fa-chart-line"></i> Hard</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-mug-hot"></i></div>
+          <div class="card-content"><h3>Tiramisu</h3><p class="description">Coffee & mascarpone.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 45 min</span><span><i class="fas fa-signal"></i> Medium</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-bread-slice"></i></div>
+          <div class="card-content"><h3>Vanilla Cupcakes</h3><p class="description">Fluffy with buttercream.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span><span class="rating-number">5.0</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 35 min</span><span><i class="fas fa-signal"></i> Easy</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+        <article class="recipe-card">
+          <div class="card-image"><i class="fas fa-palette"></i></div>
+          <div class="card-content"><h3>Croissants</h3><p class="description">Buttery, flaky layers.</p><div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></span><span class="rating-number">4.7</span></div><div class="meta-info"><span><i class="far fa-clock"></i> 4 hr</span><span><i class="fas fa-chart-line"></i> Hard</span></div><a class="recipe-btn view-recipe">View Recipe</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- categories page -->
+    <section id="categories" class="page">
+      <div class="page-title">
+        <i class="fas fa-tags"></i>
+        <h2>Recipe Categories</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card"><div class="category-icon"><i class="fas fa-cake-candles"></i></div><h3>Cakes</h3><p>94 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-cookie"></i></div><h3>Cookies</h3><p>67 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-pie-chart"></i></div><h3>Pies & Tarts</h3><p>43 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-bread-slice"></i></div><h3>Cupcakes</h3><p>52 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-circle"></i></div><h3>Macarons</h3><p>18 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-palette"></i></div><h3>Viennoiserie</h3><p>21 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-ice-cream"></i></div><h3>Frozen Desserts</h3><p>33 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-mug-hot"></i></div><h3>No-Bake</h3><p>29 recipes</p></div>
+      </div>
+    </section>
+
+    <!-- About page -->
+    <section id="about" class="page">
+      <div class="page-title">
+        <i class="fas fa-heart"></i>
+        <h2>About Us</h2>
+      </div>
+      <div class="about-section">
+        <h2>Pastry Recipes · Sweetness from the Heart</h2>
+        <p>We believe that every great day starts with a little something sweet. Founded in 2025, Pastry Recipes is dedicated to sharing reliable, tested recipes for bakers of all levels. From flaky croissants to decadent cheesecakes, we're here to help you create magic in the kitchen.</p>
+        <div class="about-stats">
+          <div class="stat-item"><div class="stat-number">350+</div><div class="stat-label">Pastry Recipes</div></div>
+          <div class="stat-item"><div class="stat-number">1.2M</div><div class="stat-label">Happy Bakers</div></div>
+          <div class="stat-item"><div class="stat-number">12</div><div class="stat-label">Pastry Chefs</div></div>
+        </div>
+        <h3 style="margin-top: 3rem; font-size: 1.8rem;">Meet the Team</h3>
+        <div class="team-grid">
+          <div class="team-member"><i class="fas fa-crown"></i><h4>Yuzhao</h4><p>Founder & Head Baker</p></div>
+          <div class="team-member"><i class="fas fa-camera-retro"></i><h4>Yuzhao</h4><p>Photography & Styling</p></div>
+          <div class="team-member"><i class="fas fa-pen-fancy"></i><h4>Yuzhao</h4><p>Recipe Developer</p></div>
+        </div>
+        <p style="margin-top: 2.5rem; font-style: italic;">—— Baking is love made edible.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- view recipe window  -->
+  <div class="modal-overlay" id="recipeModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i class="fas fa-cake-candles"></i></div>
+        <h2 id="modalTitle">Chocolate Chip Cookies</h2>
+      </div>
+      <div class="modal-recipe-grid">
+        <div class="modal-section">
+          <h3><i class="fas fa-shopping-basket"></i> Ingredients</h3>
+          <ul id="modalIngredients"></ul>
+        </div>
+        <div class="modal-section">
+          <h3><i class="fas fa-list-ol"></i> Instructions</h3>
+          <ol id="modalSteps"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="copyright"><i class="far fa-copyright"></i> 2025 Pastry Recipes · Sweet Recipes</div>
+      <div class="footer-links"><a href="#">About</a><a href="#">Privacy</a><a href="#">Contact</a><a href="#">Submit Recipe</a></div>
+      <div class="social"><i class="fab fa-instagram"></i><i class="fab fa-pinterest"></i><i class="fab fa-facebook"></i></div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // navpage
+      const navItems = document.querySelectorAll('.nav-item');
+      const pages = document.querySelectorAll('.page');
+
+      function switchPage(pageId) {
+        pages.forEach(page => page.classList.remove('active-page'));
+        const activePage = document.getElementById(pageId);
+        if (activePage) activePage.classList.add('active-page');
+
+        navItems.forEach(item => {
+          if (item.dataset.page === pageId) {
+            item.classList.add('active');
+          } else {
+            item.classList.remove('active');
+          }
+        });
+      }
+
+      navItems.forEach(item => {
+        item.addEventListener('click', (e) => {
+          e.preventDefault();
+          const pageId = item.dataset.page;
+          switchPage(pageId);
+          window.location.hash = pageId;
+        });
+      });
+
+      const hash = window.location.hash.substring(1);
+      if (hash && ['home','recipes','categories','about'].includes(hash)) {
+        switchPage(hash);
+      } else {
+        switchPage('home');
+      }
+
+      // ---------- Recipes info ----------
+      const recipeDB = {
+        'Chocolate Chip Cookies': {
+          ingredients: [
+            '2 1/4 cups all-purpose flour', '1 tsp baking soda', '1 tsp salt', 
+            '1 cup unsalted butter, softened', '3/4 cup granulated sugar', 
+            '3/4 cup packed brown sugar', '1 tsp vanilla extract', '2 large eggs', 
+            '2 cups semisweet chocolate chips'
+          ],
+          steps: [
+            'Preheat oven to 375°F (190°C).',
+            'Combine flour, baking soda and salt in a small bowl.',
+            'Beat butter, granulated sugar, brown sugar and vanilla in large mixer bowl until creamy.',
+            'Add eggs, one at a time, beating well after each.',
+            'Gradually beat in flour mixture. Stir in chocolate chips.',
+            'Drop by rounded tablespoons onto ungreased baking sheets.',
+            'Bake for 9 to 11 minutes or until golden brown. Cool on sheets for 2 minutes; transfer to wire racks.'
+          ]
+        },
+        'New York Cheesecake': {
+          ingredients: [
+            '1 1/2 cups graham cracker crumbs', '1/4 cup sugar', '1/2 cup melted butter',
+            '4 packages (8 oz each) cream cheese, softened', '1 1/4 cups sugar',
+            '1 tsp vanilla extract', '4 large eggs', '2/3 cup sour cream', '2/3 cup heavy cream'
+          ],
+          steps: [
+            'Preheat oven to 325°F (160°C). Mix crust ingredients, press into springform pan. Bake 10 min.',
+            'Beat cream cheese, sugar and vanilla until smooth. Add eggs one at a time.',
+            'Stir in sour cream and heavy cream just until blended.',
+            'Pour over crust. Bake 55-60 min until center is almost set.',
+            'Cool completely, then refrigerate at least 4 hours.'
+          ]
+        },
+        'Apple Pie': {
+          ingredients: [
+            '1 double crust pie dough', '6-7 cups sliced peeled apples', '3/4 cup sugar',
+            '2 tbsp flour', '1 tsp cinnamon', '1/4 tsp nutmeg', '2 tbsp butter', '1 egg wash'
+          ],
+          steps: [
+            'Preheat oven to 425°F (220°C).',
+            'Mix apples with sugar, flour, cinnamon, nutmeg.',
+            'Line pie dish with bottom crust, fill with apple mixture, dot with butter.',
+            'Cover with top crust, seal and cut vents. Brush with egg wash.',
+            'Bake 45-50 min until golden and bubbly. Cool before serving.'
+          ]
+        },
+        'Fudgy Brownies': {
+          ingredients: [
+            '1/2 cup butter', '8 oz semisweet chocolate', '1 1/4 cups sugar',
+            '3 eggs', '1 tsp vanilla', '3/4 cup flour', '1/4 cup cocoa powder', '1/2 tsp salt'
+          ],
+          steps: [
+            'Preheat oven to 350°F (175°C). Grease 8-inch pan.',
+            'Melt butter and chocolate together. Stir in sugar.',
+            'Beat in eggs one at a time, then vanilla.',
+            'Fold in flour, cocoa and salt until just combined.',
+            'Pour into pan, bake 25-30 min (toothpick with moist crumbs). Cool completely.'
+          ]
+        },
+        'French Macarons': {
+          ingredients: [
+            '1 3/4 cups powdered sugar', '1 cup almond flour', '3 egg whites (aged)',
+            '1/4 cup granulated sugar', 'Food coloring (optional)',
+            'For filling: 1/2 cup butter, 1 cup powdered sugar, 1 tsp vanilla'
+          ],
+          steps: [
+            'Sift almond flour and powdered sugar together.',
+            'Beat egg whites until foamy, gradually add granulated sugar until stiff peaks.',
+            'Fold dry ingredients into meringue until lava-like consistency.',
+            'Pipe 1.5-inch rounds on parchment. Let sit 30-60 min until skin forms.',
+            'Bake at 300°F (150°C) for 15-18 min. Cool, then fill with buttercream.'
+          ]
+        },
+        'Tiramisu': {
+          ingredients: [
+            '6 egg yolks', '3/4 cup sugar', '1 cup mascarpone', '1 1/2 cups heavy cream',
+            '2 cups strong coffee, cooled', '1/4 cup coffee liqueur (optional)',
+            '24-30 ladyfingers', 'Cocoa powder for dusting'
+          ],
+          steps: [
+            'Whisk yolks and sugar over simmering water until thick. Cool, then beat in mascarpone.',
+            'Whip cream to stiff peaks, fold into mascarpone mixture.',
+            'Combine coffee and liqueur. Quickly dip ladyfingers, layer in dish.',
+            'Spread half the cream, repeat layers. Dust with cocoa.',
+            'Refrigerate at least 4 hours before serving.'
+          ]
+        },
+        'Vanilla Cupcakes': {
+          ingredients: [
+            '1 1/2 cups flour', '1 1/2 tsp baking powder', '1/4 tsp salt',
+            '1/2 cup butter, softened', '1 cup sugar', '2 eggs', '1 tsp vanilla',
+            '1/2 cup milk'
+          ],
+          steps: [
+            'Preheat oven to 350°F. Line muffin pan.',
+            'Whisk dry ingredients. Beat butter and sugar until light, add eggs one at a time.',
+            'Alternately add dry ingredients and milk, beginning and ending with dry.',
+            'Fill cups 2/3 full. Bake 18-20 min. Cool completely before frosting.'
+          ]
+        },
+        'Croissants': {
+          ingredients: [
+            '4 cups flour', '1/3 cup sugar', '2 tsp salt', '1 tbsp active dry yeast',
+            '1 1/4 cups warm milk', '1 cup cold butter (for lamination)'
+          ],
+          steps: [
+            'Mix flour, sugar, salt, yeast. Add milk, knead into dough. Chill 1 hr.',
+            'Roll dough into rectangle, place cold butter slab on half, fold, seal.',
+            'Do three letter folds, chilling 30 min between each.',
+            'Roll to large rectangle, cut into triangles, roll up into crescents.',
+            'Proof until puffy, brush with egg wash. Bake at 400°F (200°C) for 15-18 min.'
+          ]
+        }
+      };
+      const defaultRecipe = {
+        ingredients: ['Ingredient A', 'Ingredient B', 'Ingredient C'],
+        steps: ['Step 1: Prepare.', 'Step 2: Cook.', 'Step 3: Enjoy!']
+      };
+
+      // window element
+      const modal = document.getElementById('recipeModal');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalIngredients = document.getElementById('modalIngredients');
+      const modalSteps = document.getElementById('modalSteps');
+      const closeBtn = document.getElementById('closeModal');
+
+      // showRecipe
+      function showRecipe(recipeName) {
+        const data = recipeDB[recipeName] || defaultRecipe;
+        modalTitle.textContent = recipeName;
+        // place ingredients
+        modalIngredients.innerHTML = '';
+        data.ingredients.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          modalIngredients.appendChild(li);
+        });
+        // place steps
+        modalSteps.innerHTML = '';
+        data.steps.forEach(step => {
+          const li = document.createElement('li');
+          li.textContent = step;
+          modalSteps.appendChild(li);
+        });
+        modal.classList.add('active');
+      }
+
+      // close window
+      function closeModal() {
+        modal.classList.remove('active');
+      }
+
+      // apply function to vieew recipe buttom
+      document.body.addEventListener('click', (e) => {
+        const btn = e.target.closest('.view-recipe');
+        if (!btn) return;
+        e.preventDefault();
+
+        const card = btn.closest('.recipe-card');
+        if (card) {
+          const titleElem = card.querySelector('.card-content h3');
+          if (titleElem) {
+            const recipeName = titleElem.textContent.trim();
+            showRecipe(recipeName);
+          }
+        }
+      });
+
+      // close window
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      closeBtn.addEventListener('click', closeModal);
+
+
+      // Make "Explore more" clickable – switch to Recipes page
+      const exploreMore = document.getElementById('exploreMoreLink');
+      if (exploreMore) {
+      exploreMore.addEventListener('click', function(e) {
+          e.preventDefault();
+          switchPage('recipes');
+      });
+    }
+
+    })();
+  </script>
+</body>
+</html>
