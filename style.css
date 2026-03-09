@@ -18,7 +18,7 @@
       padding: 0 24px;
     }
 
-    /* navbar */
+    /* 导航栏 */
     .navbar {
       display: flex;
       justify-content: space-between;
@@ -71,7 +71,7 @@
       display: block;
     }
 
-    /* Search Hero area (home page) */
+    /* 搜索 Hero 区 (首页专属) */
     .hero {
       background: linear-gradient(112deg, #fff6ed 0%, #fceae3 100%);
       border-radius: 2.5rem;
@@ -141,7 +141,7 @@
       background: #c55328;
     }
 
-    /* page title */
+    /* 通用页面标题 */
     .page-title {
       font-size: 2.5rem;
       font-weight: 600;
@@ -156,7 +156,7 @@
       font-size: 2.2rem;
     }
 
-    /* card grid */
+    /* 卡片网格 */
     .recipe-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -282,7 +282,7 @@
       color: white;
     }
 
-    /* category cards */
+    /* 分类卡片 */
     .categories-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -320,7 +320,7 @@
       font-size: 1rem;
     }
 
-    /* about page */
+    /* 关于页 */
     .about-section {
       background: white;
       border-radius: 3rem;
@@ -384,7 +384,7 @@
       color: #896e5d;
     }
 
-    /* ---------- recipe window ---------- */
+    /* ---------- 优化后的模态框 (并排两列) ---------- */
     .modal-overlay {
       display: none;
       position: fixed;
@@ -444,7 +444,7 @@
       color: #2e241e;
     }
 
-    /* two columns display */
+    /* 两列布局 */
     .modal-recipe-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -482,7 +482,35 @@
       list-style-type: decimal;
     }
 
-    /* single column for mobile */
+    /* 隐藏类用于搜索结果过滤 */
+    .hidden {
+      display: none;
+    }
+
+    /* 无结果提示样式 */
+    .no-results-message {
+      text-align: center;
+      padding: 3rem 2rem;
+      background: #f9f0e9;
+      border-radius: 3rem;
+      margin: 2rem 0;
+    }
+    .no-results-message i {
+      font-size: 4rem;
+      color: #c46b41;
+      margin-bottom: 1rem;
+    }
+    .no-results-message h3 {
+      font-size: 2rem;
+      color: #5f4e44;
+      margin-bottom: 0.5rem;
+    }
+    .no-results-message p {
+      font-size: 1.2rem;
+      color: #7e6b5d;
+    }
+
+    /* 移动端改为单列 */
     @media (max-width: 700px) {
       .modal-recipe-grid {
         grid-template-columns: 1fr;
@@ -490,7 +518,7 @@
       }
     }
 
-    /* footer */
+    /* 页脚 */
     footer {
       background: #2e2722;
       color: #ddd2c9;
@@ -534,9 +562,7 @@
       color: #e67e22;
     }
 
-    
-
-    /* Responsive Web Design */
+    /* 响应式 */
     @media (max-width: 700px) {
       .navbar {
         flex-direction: column;
@@ -579,6 +605,5 @@
         flex-wrap: wrap;
         justify-content: center;
       }
-
-      
     }
+  

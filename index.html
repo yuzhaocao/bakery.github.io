@@ -36,8 +36,8 @@
           <h1>Sweet Treats &<br><span>Pastries</span> to Bake</h1>
           <p>Find the best recipes for cakes, cookies, pies and more. Easy to follow, hard to resist.</p>
           <div class="search-box">
-            <input type="text" placeholder="Search recipes... e.g. 'Chocolate Chip Cookies'">
-            <button><i class="fas fa-search"></i> Search</button>
+            <input type="text" id="searchInput" placeholder="Search recipes... e.g. 'Chocolate Chip Cookies'">
+            <button id="searchButton"><i class="fas fa-search"></i> Search</button>
           </div>
         </div>
       </div>
@@ -117,8 +117,9 @@
       </div>
       <!-- explore more -->
       <div style="text-align: center; margin: 1.5rem 0 2.5rem;">
-         <span id="exploreMoreLink" style="background: #f0e3da; padding: 0.6rem 2rem; border-radius: 40px; color: #864f32; font-weight: 500; cursor: pointer;">
-         <i class="fas fa-list-ul" style="margin-right: 10px;"></i>Explore more: Cupcakes · Puff Pastry · Pies </span>
+        <span id="exploreMoreLink" style="background: #f0e3da; padding: 0.6rem 2rem; border-radius: 40px; color: #864f32; font-weight: 500; cursor: pointer;">
+          <i class="fas fa-list-ul" style="margin-right: 10px;"></i>Explore more: Cupcakes · Puff Pastry · Pies
+        </span>
       </div>
     </section>
 
@@ -128,6 +129,14 @@
         <i class="fas fa-book-open"></i>
         <h2>All Pastry Recipes</h2>
       </div>
+      
+      <!-- No recipes found -->
+      <div class="no-results-message" id="noResultsMessage" style="display: none;">
+        <i class="fas fa-search"></i>
+        <h3>No recipes found</h3>
+        <p>Try different keywords or browse all recipes.</p>
+      </div>
+
       <div class="recipe-grid">
         <article class="recipe-card">
           <div class="card-image"><i class="fas fa-cookie-bite"></i></div>
@@ -171,14 +180,14 @@
         <h2>Recipe Categories</h2>
       </div>
       <div class="categories-grid">
-        <div class="category-card"><div class="category-icon"><i class="fas fa-cake-candles"></i></div><h3>Cakes</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-cookie"></i></div><h3>Cookies</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-pie-chart"></i></div><h3>Pies & Tarts</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-bread-slice"></i></div><h3>Cupcakes</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-circle"></i></div><h3>Macarons</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-palette"></i></div><h3>Viennoiserie</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-ice-cream"></i></div><h3>Frozen Desserts</h3><p>0 recipes</p></div>
-        <div class="category-card"><div class="category-icon"><i class="fas fa-mug-hot"></i></div><h3>No-Bake</h3><p>0 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-cake-candles"></i></div><h3>Cakes</h3><p>94 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-cookie"></i></div><h3>Cookies</h3><p>67 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-pie-chart"></i></div><h3>Pies & Tarts</h3><p>43 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-cupcake"></i></div><h3>Cupcakes</h3><p>52 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-candy"></i></div><h3>Macarons</h3><p>18 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-bread-slice"></i></div><h3>Viennoiserie</h3><p>21 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-ice-cream"></i></div><h3>Frozen Desserts</h3><p>33 recipes</p></div>
+        <div class="category-card"><div class="category-icon"><i class="fas fa-mug-hot"></i></div><h3>No-Bake</h3><p>29 recipes</p></div>
       </div>
     </section>
 
@@ -194,7 +203,7 @@
           Pastry Recipes is dedicated to sharing reliable, tested recipes for bakers of all levels. 
           From flaky croissants to decadent cheesecakes, we're here to help you create magic in the kitchen.</p>
 
-        <p>Functionalities onsite to be continued. e.g. Search, Categories page and footer</p>
+        <p>Functionalities onsite to be continued. e.g. Categories page and footer</p>
         <h3 style="margin-top: 3rem; font-size: 1.8rem;">Meet the Team</h3>
         <div class="team-grid">
           <div class="team-member"><i class="fas fa-crown"></i><h4>Yuzhao</h4><p>Founder & Head Baker</p></div>
@@ -230,8 +239,8 @@
   <!-- footer -->
   <footer>
     <div class="container footer-content">
-      <div class="copyright"><i class="far fa-copyright"></i> 2025 Pastry Recipes · Sweet Recipes</div>
-      <div class="footer-links"><a href="#">Contact Us</a><a href="#">Submit Recipe</a></div>
+      <div class="copyright"><i class="far fa-copyright"></i> 2025 Pastry Haven · Sweet Recipes</div>
+      <div class="footer-links"><a href="#">About</a><a href="#">Privacy</a><a href="#">Contact</a><a href="#">Submit Recipe</a></div>
       <div class="social"><i class="fab fa-instagram"></i><i class="fab fa-pinterest"></i><i class="fab fa-facebook"></i></div>
     </div>
   </footer>
@@ -256,20 +265,93 @@
         });
       }
 
+      // reset search filter on click the navigation items
       navItems.forEach(item => {
         item.addEventListener('click', (e) => {
           e.preventDefault();
           const pageId = item.dataset.page;
           switchPage(pageId);
           window.location.hash = pageId;
+          // display all recipes on click recipes page
+          if (pageId === 'recipes') {
+            resetSearchFilter();
+          }
         });
       });
 
+      // handle URL hash
       const hash = window.location.hash.substring(1);
       if (hash && ['home','recipes','categories','about'].includes(hash)) {
         switchPage(hash);
+        if (hash === 'recipes') resetSearchFilter();
       } else {
         switchPage('home');
+      }
+
+      // ---------- Search function ----------
+      const searchInput = document.getElementById('searchInput');
+      const searchButton = document.getElementById('searchButton');
+      const noResultsMessage = document.getElementById('noResultsMessage');
+
+      // reset recipe page and hide hidden item (non-search result)
+      function resetSearchFilter() {
+        const cards = document.querySelectorAll('#recipes .recipe-card');
+        cards.forEach(card => card.classList.remove('hidden'));
+        if (noResultsMessage) noResultsMessage.style.display = 'none';
+      }
+
+      // perform search
+      function performSearch() {
+        const query = searchInput.value.trim().toLowerCase();
+        if (query === '') {
+          // display all on empty search item
+          switchPage('recipes');
+          resetSearchFilter();
+          return;
+        }
+
+        switchPage('recipes');
+
+        const cards = document.querySelectorAll('#recipes .recipe-card');
+        let anyMatch = false;
+        cards.forEach(card => {
+          const title = card.querySelector('h3')?.textContent.toLowerCase() || '';
+          const desc = card.querySelector('.description')?.textContent.toLowerCase() || '';
+          if (title.includes(query) || desc.includes(query)) {
+            card.classList.remove('hidden');
+            anyMatch = true;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        // no result display
+        if (noResultsMessage) {
+          noResultsMessage.style.display = anyMatch ? 'none' : 'block';
+        }
+      }
+
+      // link search event
+      searchButton.addEventListener('click', (e) => {
+        e.preventDefault();
+        performSearch();
+      });
+
+      searchInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          performSearch();
+        }
+      });
+
+      // ---------- link "Explore more" to Recipes page ----------
+      const exploreMore = document.getElementById('exploreMoreLink');
+      if (exploreMore) {
+        exploreMore.addEventListener('click', function(e) {
+          e.preventDefault();
+          switchPage('recipes');
+          resetSearchFilter(); 
+        });
       }
 
       // ---------- Recipes info ----------
@@ -391,14 +473,14 @@
         steps: ['Step 1: Prepare.', 'Step 2: Cook.', 'Step 3: Enjoy!']
       };
 
-      // window element
+      // modal/overlay window element
       const modal = document.getElementById('recipeModal');
       const modalTitle = document.getElementById('modalTitle');
       const modalIngredients = document.getElementById('modalIngredients');
       const modalSteps = document.getElementById('modalSteps');
       const closeBtn = document.getElementById('closeModal');
 
-      // showRecipe
+      // show recipes
       function showRecipe(recipeName) {
         const data = recipeDB[recipeName] || defaultRecipe;
         modalTitle.textContent = recipeName;
@@ -419,7 +501,7 @@
         modal.classList.add('active');
       }
 
-      // close window
+      // close overlay window
       function closeModal() {
         modal.classList.remove('active');
       }
@@ -445,16 +527,6 @@
         if (e.target === modal) closeModal();
       });
       closeBtn.addEventListener('click', closeModal);
-
-
-      // Make "Explore more" clickable – switch to Recipes page
-      const exploreMore = document.getElementById('exploreMoreLink');
-      if (exploreMore) {
-      exploreMore.addEventListener('click', function(e) {
-          e.preventDefault();
-          switchPage('recipes');
-      });
-    }
 
     })();
   </script>
